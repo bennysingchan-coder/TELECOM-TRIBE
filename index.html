@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>電部部落 | 1000M / 2500M 專人安裝查詢</title>
+  <title>電訊部落 TELECOM TRIBE | 1000M / 2500M 專人安裝查詢</title>
   
   <!-- 基本 SEO Meta Tags -->
-  <meta name="description" content="專為香港家庭提供穩定極速光纖入屋寬頻服務，包括 1000M 及 2500M 寬頻計劃、Wi-Fi 7 路由器配置、5G 流動通訊及家居娛樂組合。立即透過 WhatsApp 查詢最新優惠！">
-  <meta name="keywords" content="香港寬頻, 光纖入屋, 1000M寬頻, 2500M寬頻, 家居寬頻優惠, Wi-Fi 7, 5G計劃, 寬頻轉台">
-  <meta name="author" content="Benny | 數碼電訊服務專員">
+  <meta name="description" content="電訊部落 TELECOM TRIBE 專為香港家庭提供穩定極速光纖入屋寬頻服務，包括 1000M 及 2500M 寬頻計劃、Wi-Fi 7 路由器配置、5G 流動通訊及家居娛樂組合。立即透過 WhatsApp 查詢最新優惠！">
+  <meta name="keywords" content="電訊部落, TELECOM TRIBE, 香港寬頻, 光纖入屋, 1000M寬頻, 2500M寬頻, 家居寬頻優惠, Wi-Fi 7, 5G計劃, 寬頻轉台">
+  <meta name="author" content="Benny | 電訊部落 TELECOM TRIBE">
   <meta name="robots" content="index, follow">
   
   <!-- Open Graph (社交媒體分享預覽) -->
-  <meta property="og:title" content="極速光纖寬頻及家居電訊服務 | 1000M / 2500M 優惠計劃">
+  <meta property="og:title" content="電訊部落 TELECOM TRIBE | 極速光纖寬頻及家居電訊服務">
   <meta property="og:description" content="全屋無死角極速上網體驗，專人跟進安裝及轉台安排，立即 WhatsApp 查詢專屬地址優惠。">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_HK">
@@ -22,14 +22,14 @@
        1. CSS 變數與基礎無障礙設定
        ========================================= */
     :root {
-      --primary: #0052cc;       /* 專業電訊深藍 (高對比度) */
-      --primary-dark: #003d99;
-      --accent: #00a3bf;        /* 科技青藍 */
-      --whatsapp: #1ebe57;      /* WhatsApp 專屬綠 (調整至符合無障礙對比) */
+      --primary: #006b5b;       /* 呼應 Logo 青綠科技色調 (高對比度) */
+      --primary-dark: #004d40;
+      --accent: #00897b;
+      --whatsapp: #1ebe57;
       --whatsapp-dark: #158f40;
       --bg-light: #f4f7fb;
       --bg-white: #ffffff;
-      --text-main: #172b4d;     /* 深炭灰，確保高可讀性 */
+      --text-main: #172b4d;
       --text-muted: #42526e;
       --border-color: #dfe1e6;
       --shadow-sm: 0 2px 8px rgba(9, 30, 66, 0.08);
@@ -38,7 +38,7 @@
       --max-width: 1140px;
     }
 
-    * {
+    *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
@@ -57,7 +57,6 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* 鍵盤導覽 Focus 清晰外框 (無障礙設計) */
     a:focus-visible,
     button:focus-visible,
     input:focus-visible,
@@ -67,7 +66,6 @@
       outline-offset: 2px;
     }
 
-    /* 跳至主要內容連結 (無障礙輔助) */
     .skip-link {
       position: absolute;
       top: -50px;
@@ -117,7 +115,6 @@
       font-size: 1.05rem;
     }
 
-    /* 按鈕樣式 */
     .btn {
       display: inline-flex;
       align-items: center;
@@ -176,7 +173,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 70px;
+      height: 72px;
     }
 
     .brand {
@@ -184,15 +181,31 @@
       align-items: center;
       gap: 10px;
       text-decoration: none;
-      color: var(--primary);
+      color: var(--text-main);
       font-weight: 800;
-      font-size: 1.25rem;
+      font-size: 1.15rem;
+      line-height: 1.15;
     }
 
-    .brand svg {
-      width: 28px;
-      height: 28px;
-      fill: currentColor;
+    .brand img {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--primary);
     }
 
     .nav-menu {
@@ -228,7 +241,7 @@
        3. 首頁主視覺 (Hero Section)
        ========================================= */
     .hero {
-      background: linear-gradient(135deg, #071e46 0%, #0052cc 65%, #008da6 100%);
+      background: linear-gradient(135deg, #072c2a 0%, #006b5b 60%, #0052cc 100%);
       color: #ffffff;
       padding: 88px 0;
     }
@@ -259,7 +272,7 @@
 
     .hero p {
       font-size: 1.15rem;
-      color: #e6f0ff;
+      color: #e6fffb;
       margin-bottom: 32px;
       max-width: 560px;
     }
@@ -326,7 +339,7 @@
       width: 48px;
       height: 48px;
       border-radius: 10px;
-      background: #e6f0ff;
+      background: #e0f2f1;
       color: var(--primary);
       display: flex;
       align-items: center;
@@ -372,7 +385,7 @@
     }
 
     thead th {
-      background-color: #071e46;
+      background-color: #072c2a;
       color: #ffffff;
       font-weight: 700;
       font-size: 1.05rem;
@@ -433,17 +446,19 @@
     }
 
     .about-visual {
-      background: linear-gradient(135deg, #e6f0ff 0%, #d9f7be 100%);
+      background: linear-gradient(135deg, #e0f2f1 0%, #d9f7be 100%);
       border-radius: var(--radius);
       padding: 32px 24px;
       text-align: center;
     }
 
-    .about-visual svg {
-      width: 80px;
-      height: 80px;
-      color: var(--primary);
+    .about-visual img.about-logo {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      object-fit: cover;
       margin-bottom: 12px;
+      box-shadow: var(--shadow-sm);
     }
 
     .about-stats {
@@ -555,7 +570,7 @@
     }
 
     .info-badge {
-      background: #e6f0ff;
+      background: #e0f2f1;
       color: var(--primary);
       width: 40px;
       height: 40px;
@@ -622,8 +637,8 @@
        9. 頁尾與懸浮 WhatsApp 按鈕
        ========================================= */
     footer {
-      background-color: #071e46;
-      color: #b3c7e6;
+      background-color: #072c2a;
+      color: #b2dfdb;
       padding: 36px 0;
       text-align: center;
       font-size: 0.92rem;
@@ -675,7 +690,7 @@
       .nav-menu {
         display: none;
         position: absolute;
-        top: 70px;
+        top: 72px;
         left: 0;
         width: 100%;
         background: #ffffff;
@@ -695,7 +710,7 @@
       }
 
       .floating-wa span {
-        display: none; /* 手機版保留圖示避免遮擋文字 */
+        display: none;
       }
       .floating-wa {
         padding: 14px;
@@ -706,17 +721,17 @@
 </head>
 <body>
 
-  <!-- 無障礙跳轉連結 -->
   <a href="#main-content" class="skip-link">跳至主要內容</a>
 
   <!-- 頂部導覽列 -->
   <header>
     <div class="container nav-wrapper">
-      <a href="#home" class="brand" aria-label="極速光纖寬頻專線首頁">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
-        </svg>
-        <span>極速光纖家居寬頻</span>
+      <a href="#home" class="brand" aria-label="電訊部落 TELECOM TRIBE 首頁">
+        <img src="logo.jpg" alt="電訊部落 TELECOM TRIBE Logo">
+        <span class="brand-text">
+          <span>電訊部落</span>
+          <span class="brand-sub">TELECOM TRIBE</span>
+        </span>
       </a>
 
       <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMenu" aria-label="開啟主選單">
@@ -740,11 +755,11 @@
     <section id="home" class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="hero-badge">香港家庭光纖入屋首選 • 覆蓋公屋、居屋及私人屋苑</span>
+          <span class="hero-badge">電訊部落 TELECOM TRIBE • 覆蓋公屋、居屋及私人屋苑</span>
           <h1>全屋極速光纖寬頻<br>1000M / 2500M 穩定零延遲</h1>
           <p>專為香港家庭設計，無論全家同時睇 4K 串流影片、在家工作（WFH）視像會議定打機直播，都保持極致流暢。專人一對一跟進覆蓋查詢及安裝安排。</p>
           <div class="hero-actions">
-            <a href="https://wa.me/85259247345?text=你好！我想查詢香港家居光纖寬頻地址覆蓋及最新優惠。" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" aria-label="透過 WhatsApp 立即查詢地址覆蓋">
+            <a href="https://wa.me/85259247345?text=你好！我想向電訊部落查詢香港家居光纖寬頻地址覆蓋及最新優惠。" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" aria-label="透過 WhatsApp 立即查詢地址覆蓋">
               💬 WhatsApp 查詢地址優惠
             </a>
             <a href="#pricing" class="btn btn-outline">
@@ -754,7 +769,7 @@
         </div>
 
         <aside class="hero-card" aria-label="服務核心優勢">
-          <h2>點解揀我哋安排寬頻？</h2>
+          <h2>點解揀電訊部落安排寬頻？</h2>
           <ul class="hero-highlights">
             <li>✅ <strong>專屬屋苑折扣：</strong>比門市更靈活嘅網上限時月費回贈</li>
             <li>✅ <strong>無縫轉台銜接：</strong>精準計算舊約到期日，避免雙重收費</li>
@@ -847,12 +862,12 @@
               <tr>
                 <th scope="row">立即查詢覆蓋</th>
                 <td>
-                  <a href="https://wa.me/85290000000?text=你好！我想查詢【1000M光纖寬頻計劃】嘅大廈覆蓋同最新優惠。" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  <a href="https://wa.me/85259247345?text=你好！我想向電訊部落查詢【1000M光纖寬頻計劃】嘅大廈覆蓋同最新優惠。" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                     查詢 1000M 優惠
                   </a>
                 </td>
                 <td>
-                  <a href="https://wa.me/85290000000?text=你好！我想查詢【2500M光纖寬頻計劃】嘅大廈覆蓋同最新優惠。" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                  <a href="https://wa.me/85259247345?text=你好！我想向電訊部落查詢【2500M光纖寬頻計劃】嘅大廈覆蓋同最新優惠。" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
                     查詢 2500M 優惠
                   </a>
                 </td>
@@ -869,17 +884,15 @@
       <div class="container">
         <div class="about-box">
           <div class="about-visual">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
-            </svg>
-            <h3>數碼電訊銷售專員 Benny</h3>
-            <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 6px;">香港註冊電訊服務顧問</p>
+            <img src="logo.jpg" alt="電訊部落 TELECOM TRIBE" class="about-logo">
+            <h3>電訊部落 TELECOM TRIBE</h3>
+            <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 6px;">數碼電訊銷售專員 Benny</p>
           </div>
 
           <div>
-            <h2 style="font-size: 1.8rem; margin-bottom: 14px;">關於我哋的服務承諾</h2>
+            <h2 style="font-size: 1.8rem; margin-bottom: 14px;">關於電訊部落的服務承諾</h2>
             <p style="margin-bottom: 14px; color: var(--text-muted);">
-              你好！我係負責香港住宅寬頻及流動通訊業務嘅數碼銷售專員。我深明香港家庭喺揀選寬頻時，最怕遇到「海鮮價」、隱藏條款，或者轉台期間出現上網真空期。
+              你好！我係電訊部落 TELECOM TRIBE 負責香港住宅寬頻及流動通訊業務嘅數碼銷售專員。我深明香港家庭喺揀選寬頻時，最怕遇到「海鮮價」、隱藏條款，或者轉台期間出現上網真空期。
             </p>
             <p style="color: var(--text-muted);">
               因此，我堅持以<strong>透明報價、實事求是</strong>為原則，根據你屋企嘅實際居住人數、間隔大小及現有合約到期日，為你度身配對最合適嘅 1000M 或 2500M 計劃，並全程透過 WhatsApp 跟進師傅上門安裝進度。
@@ -975,14 +988,13 @@
         </div>
 
         <div class="contact-grid">
-          <!-- 左側聯絡資訊與地圖 -->
           <div class="contact-info-card">
             <div class="info-row">
               <div class="info-badge" aria-hidden="true">💬</div>
               <div>
                 <strong>WhatsApp 即時專線（最快回覆）</strong>
-                <p style="margin: 4px 0 8px; color: var(--text-muted);">+852 9000 0000（服務時間：10:00 – 22:00）</p>
-                <a href="https://wa.me/85290000000?text=你好！我想查詢家居光纖寬頻計劃。" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                <p style="margin: 4px 0 8px; color: var(--text-muted);">+852 5924 7345（服務時間：10:00 – 22:00）</p>
+                <a href="https://wa.me/85259247345?text=你好！我想向電訊部落查詢家居光纖寬頻計劃。" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
                   開啟 WhatsApp 對話
                 </a>
               </div>
@@ -992,7 +1004,7 @@
               <div class="info-badge" aria-hidden="true">📞</div>
               <div>
                 <strong>查詢熱線</strong>
-                <p><a href="tel:+85290000000" style="color: var(--primary); text-decoration: none; font-weight: 600;">+852 9000 0000</a></p>
+                <p><a href="tel:+85259247345" style="color: var(--primary); text-decoration: none; font-weight: 600;">+852 5924 7345</a></p>
               </div>
             </div>
 
@@ -1000,7 +1012,7 @@
               <div class="info-badge" aria-hidden="true">✉️</div>
               <div>
                 <strong>電郵地址</strong>
-                <p><a href="mailto:sales@hkfiber-demo.hk" style="color: var(--primary); text-decoration: none; font-weight: 600;">sales@hkfiber-demo.hk</a></p>
+                <p><a href="mailto:sales@telecomtribe.hk" style="color: var(--primary); text-decoration: none; font-weight: 600;">sales@telecomtribe.hk</a></p>
               </div>
             </div>
 
@@ -1012,7 +1024,6 @@
               </div>
             </div>
 
-            <!-- 嵌入式 Google 地圖 (九龍灣示意) -->
             <iframe
               class="map-frame"
               title="服務中心位置地圖"
@@ -1022,7 +1033,6 @@
             </iframe>
           </div>
 
-          <!-- 右側前端互動聯絡表單 -->
           <form class="contact-form" id="inquiryForm" aria-label="寬頻服務查詢表單">
             <h3 style="font-size: 1.4rem; margin-bottom: 18px;">網上預約報價表格</h3>
             
@@ -1071,13 +1081,13 @@
   <!-- 頁尾 -->
   <footer>
     <div class="container">
-      <p>&copy; <span id="currentYear"></span> 極速光纖家居寬頻服務專線. 版權所有。</p>
+      <p>&copy; <span id="currentYear"></span> 電訊部落 TELECOM TRIBE. 版權所有。</p>
       <p style="margin-top: 6px; font-size: 0.85rem;">本網頁提供之計劃詳情及價格僅供參考，所有服務受相關電訊服務供應商之條款及細則約束。</p>
     </div>
   </footer>
 
   <!-- 右下角懸浮 WhatsApp 按鈕 -->
-  <a href="https://wa.me/85290000000?text=你好！我想查詢香港家居光纖寬頻優惠。" target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="透過 WhatsApp 聯絡專員">
+  <a href="https://wa.me/85259247345?text=你好！我想向電訊部落查詢香港家居光纖寬頻優惠。" target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="透過 WhatsApp 聯絡專員">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
       <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
     </svg>
@@ -1096,53 +1106,37 @@
 
       menuToggle.addEventListener('click', function () {
         const isOpen = navMenu.classList.toggle('open');
-        menuToggle.setAttribute('aria-expanded', isOpen);
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
       });
 
-      // 點擊導覽連結後自動收起手機選單
-      navMenu.querySelectorAll('a').forEach(function (link) {
-        link.addEventListener('click', function () {
+      navMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
           navMenu.classList.remove('open');
           menuToggle.setAttribute('aria-expanded', 'false');
         });
       });
 
-      // 3. FAQ 摺疊面板互動 (支援無障礙 aria-expanded 狀態)
-      const faqButtons = document.querySelectorAll('.faq-question');
-      faqButtons.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          const item = this.parentElement;
-          const isActive = item.classList.contains('active');
-
-          // 先關閉其他已展開的題目
-          document.querySelectorAll('.faq-item').forEach(function (otherItem) {
-            otherItem.classList.remove('active');
-            otherItem.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
-          });
-
-          // 切換當前題目狀態
-          if (!isActive) {
-            item.classList.add('active');
-            this.setAttribute('aria-expanded', 'true');
-          }
+      // 3. FAQ 手風琴互動
+      document.querySelectorAll('.faq-question').forEach(button => {
+        button.addEventListener('click', function () {
+          const item = this.closest('.faq-item');
+          const isActive = item.classList.toggle('active');
+          this.setAttribute('aria-expanded', String(isActive));
         });
       });
 
-      // 4. 聯絡表單前端模擬提交（無後端）
+      // 4. 表單提交回饋（亦可引導直接開 WhatsApp）
       const inquiryForm = document.getElementById('inquiryForm');
       const formFeedback = document.getElementById('formFeedback');
 
       inquiryForm.addEventListener('submit', function (e) {
         e.preventDefault();
-
         const name = document.getElementById('userName').value.trim();
         const plan = document.getElementById('servicePlan').value;
         const district = document.getElementById('userDistrict').value.trim();
 
-        const areaText = district ? `（地區：${district}）` : '';
-        formFeedback.innerHTML = `✅ 多謝你，<strong>${name}</strong>！已收到你對「<strong>${plan}</strong>」${areaText}嘅查詢，專員會盡快透過電話或 WhatsApp 聯絡你。`;
         formFeedback.style.display = 'block';
-
+        formFeedback.innerHTML = `多謝 ${name}！已收到你對「${plan}」${district ? `（${district}）` : ''}嘅查詢，專員會盡快聯絡你。如需最快回覆，亦可直接按上方 WhatsApp 按鈕查詢。`;
         inquiryForm.reset();
       });
     });
