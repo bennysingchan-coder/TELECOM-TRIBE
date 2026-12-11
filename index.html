@@ -248,14 +248,14 @@
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 40px;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 36px;
       align-items: center;
     }
 
     .hero-badge {
       display: inline-block;
-      background: rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.16);
       padding: 6px 14px;
       border-radius: 50px;
       font-size: 0.9rem;
@@ -284,64 +284,123 @@
       gap: 14px;
     }
 
-    .hero-card {
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      border-radius: var(--radius);
-      padding: 28px;
-      backdrop-filter: blur(10px);
+    /* 右側 5 個 Logo 交錯擺位（無框、無底色） */
+    .hero-logos-showcase {
+      position: relative;
+      width: 100%;
+      max-width: 540px;
+      height: 360px;
+      margin: 0 auto;
     }
 
-    .hero-card h2 {
-      font-size: 1.2rem;
-      margin-bottom: 6px;
-    }
-
-    .hero-card-sub {
-      font-size: 0.9rem;
-      color: #d9f7f2;
-      margin-bottom: 20px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-    }
-
-    .brand-logos-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-    }
-
-    .brand-logo-tile {
-      background: rgba(255, 255, 255, 0.96);
-      color: #172b4d;
-      border-radius: 10px;
-      padding: 16px 14px;
+    .hero-logo-item {
+      position: absolute;
       display: flex;
-      flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      text-align: center;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
-      transition: transform 0.2s ease;
+      transition: transform 0.25s ease;
     }
 
-    .brand-logo-tile:hover {
-      transform: translateY(-2px);
+    .hero-logo-item:hover {
+      transform: scale(1.04);
     }
 
-    .brand-logo-label {
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: #42526e;
+    .hero-logo-item img {
+      display: block;
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
     }
 
-    @media (max-width: 480px) {
-      .brand-logos-grid {
+    /* 網上行 netvigator：左上 */
+    .logo-netvigator {
+      top: 4px;
+      left: 6%;
+      width: 245px;
+      height: 92px;
+    }
+
+    /* HKT：中左 */
+    .logo-hkt {
+      top: 128px;
+      left: 10%;
+      width: 175px;
+      height: 68px;
+    }
+
+    /* csl.：右上 */
+    .logo-csl {
+      top: 66px;
+      right: 2%;
+      width: 175px;
+      height: 112px;
+    }
+
+    /* 1010：左下 */
+    .logo-1010 {
+      bottom: 12px;
+      left: 12%;
+      width: 185px;
+      height: 60px;
+    }
+
+    /* now TV：右下 */
+    .logo-nowtv {
+      bottom: 6px;
+      right: 3%;
+      width: 225px;
+      height: 118px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid {
         grid-template-columns: 1fr;
       }
-    }
 
+      .hero h1 {
+        font-size: 2.1rem;
+      }
+
+      .hero-logos-showcase {
+        height: 320px;
+      }
+
+      .logo-netvigator {
+        width: 195px;
+        height: 75px;
+        left: 2%;
+      }
+
+      .logo-hkt {
+        top: 112px;
+        left: 4%;
+        width: 140px;
+        height: 55px;
+      }
+
+      .logo-csl {
+        top: 56px;
+        right: 0;
+        width: 145px;
+        height: 92px;
+      }
+
+      .logo-1010 {
+        bottom: 8px;
+        left: 6%;
+        width: 150px;
+        height: 50px;
+      }
+
+      .logo-nowtv {
+        bottom: 4px;
+        right: 0;
+        width: 180px;
+        height: 96px;
+      }
+    }
     /* =========================================
        4. 服務介紹 (Services Grid)
        ========================================= */
@@ -782,7 +841,7 @@
 
   <main id="main-content">
    <!-- 1. 首頁 Hero 區塊 -->
-    <section id="home" class="hero">
+  <section id="home" class="hero">
       <div class="container hero-grid">
         <div>
           <span class="hero-badge">家居寬頻‧手機轉台‧Now TV</span>
@@ -798,52 +857,23 @@
           </div>
         </div>
 
-        <aside class="hero-card" aria-label="涵蓋電訊及娛樂服務品牌">
-          <h2>涵蓋核心服務品牌</h2>
-          <p class="hero-card-sub">光纖寬頻、5G 流動網絡及多元影視娛樂一站式查詢</p>
-
-          <div class="brand-logos-grid">
-            <!-- 1. 網上行寬頻 -->
-            <div class="brand-logo-tile">
-              <svg height="28" viewBox="0 0 156 36" role="img" aria-label="網上行寬頻">
-                <rect x="0" y="3" width="30" height="30" rx="7" fill="#0078d4"/>
-                <path d="M8 18h14M15 11l7 7-7 7" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                <text x="38" y="24" font-family="-apple-system, BlinkMacSystemFont, 'PingFang HK', 'Microsoft JhengHei', sans-serif" font-size="18" font-weight="800" fill="#005a9e">網上行寬頻</text>
-              </svg>
-              <span class="brand-logo-label">1000M / 2500M 光纖</span>
-            </div>
-
-            <!-- 2. csl. -->
-            <div class="brand-logo-tile">
-              <svg height="28" viewBox="0 0 110 36" role="img" aria-label="csl.">
-                <circle cx="18" cy="18" r="12" fill="#e65100"/>
-                <path d="M13 18a5 5 0 0 1 8-4M13 18a5 5 0 0 0 8 4" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" fill="none"/>
-                <text x="36" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="900" fill="#172b4d">csl<tspan fill="#e65100">.</tspan></text>
-              </svg>
-              <span class="brand-logo-label">5G 流動網絡及轉台</span>
-            </div>
-
-            <!-- 3. 1010 -->
-            <div class="brand-logo-tile">
-              <svg height="28" viewBox="0 0 112 36" role="img" aria-label="1010">
-                <rect x="4" y="5" width="104" height="26" rx="6" fill="#111827"/>
-                <text x="56" y="24" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" letter-spacing="2" fill="#ffffff">1010</text>
-              </svg>
-              <span class="brand-logo-label">尊尚流動通訊方案</span>
-            </div>
-
-            <!-- 4. Now TV -->
-            <div class="brand-logo-tile">
-              <svg height="28" viewBox="0 0 124 36" role="img" aria-label="Now TV">
-                <rect x="4" y="5" width="116" height="26" rx="6" fill="#0f172a"/>
-                <text x="54" y="24" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="900" fill="#00b0ff">now</text>
-                <rect x="78" y="10" width="32" height="16" rx="3" fill="#00b0ff"/>
-                <text x="94" y="22" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#0f172a">TV</text>
-              </svg>
-              <span class="brand-logo-label">體育及娛樂頻道組合</span>
-            </div>
+        <div class="hero-logos-showcase" aria-label="合作品牌標誌：網上行 netvigator、HKT、csl.、1010、Now TV">
+          <div class="hero-logo-item logo-netvigator">
+            <img src="netvigator-logo.png" alt="網上行 netvigator">
           </div>
-        </aside>
+          <div class="hero-logo-item logo-hkt">
+            <img src="hkt-logo.png" alt="HKT">
+          </div>
+          <div class="hero-logo-item logo-csl">
+            <img src="csl-logo.png" alt="csl.">
+          </div>
+          <div class="hero-logo-item logo-1010">
+            <img src="1010-logo.png" alt="1010">
+          </div>
+          <div class="hero-logo-item logo-nowtv">
+            <img src="nowtv-logo.png" alt="Now TV">
+          </div>
+        </div>
       </div>
     </section>
 
