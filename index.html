@@ -404,18 +404,24 @@
     /* =========================================
        4. 服務介紹 (Services Grid)
        ========================================= */
+   /* =========================================
+       4. 服務介紹 (Services Grid - 3 大核心服務)
+       ========================================= */
     .services-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 24px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      align-items: stretch;
     }
 
     .service-card {
       background: var(--bg-white);
       border: 1px solid var(--border-color);
       border-radius: var(--radius);
-      padding: 28px 24px;
+      padding: 32px 26px;
       box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
       transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
@@ -424,31 +430,101 @@
       box-shadow: var(--shadow-md);
     }
 
+    .service-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
     .service-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 10px;
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
       background: #e0f2f1;
       color: var(--primary);
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 18px;
-      font-size: 1.5rem;
-      font-weight: bold;
+      font-size: 1.6rem;
+      flex-shrink: 0;
+    }
+
+    .service-price-pill {
+      background: #e6fffb;
+      color: var(--primary-dark);
+      border: 1px solid #b2dfdb;
+      padding: 6px 12px;
+      border-radius: 50px;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .service-price-pill strong {
+      font-size: 1.2rem;
+      color: var(--primary);
+      font-weight: 800;
     }
 
     .service-card h3 {
-      font-size: 1.25rem;
-      margin-bottom: 10px;
+      font-size: 1.4rem;
+      margin-bottom: 6px;
       color: var(--text-main);
     }
 
-    .service-card p {
-      color: var(--text-muted);
+    .service-subtitle {
+      color: var(--primary);
+      font-weight: 700;
       font-size: 0.96rem;
+      margin-bottom: 16px;
     }
 
+    .service-feature-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .service-features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 24px;
+      flex-grow: 1;
+    }
+
+    .service-features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      color: var(--text-main);
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .service-features li::before {
+      content: "✓";
+      color: var(--primary);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .service-card .btn {
+      width: 100%;
+      margin-top: auto;
+    }
+
+    @media (max-width: 900px) {
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+    }
     /* =========================================
        5. 價錢／計劃表格 (Pricing Table)
        ========================================= */
@@ -877,42 +953,75 @@
       </div>
     </section>
 
-    <!-- 2. 服務介紹 (4 項核心服務) -->
+    <!-- 2. 服務一覽 (3 項核心服務) -->
     <section id="services" class="section-alt">
       <div class="container">
         <div class="section-header">
-          <h2>全方位香港家居電訊服務</h2>
-          <p>針對不同家庭成員嘅上網習慣，提供由光纖寬頻到流動通訊嘅完整解決方案。</p>
+          <h2>服務一覽</h2>
+          <p>新安裝 / 轉台</p>
         </div>
 
         <div class="services-grid">
+          <!-- 1. 家居寬頻 -->
           <article class="service-card">
-            <div class="service-icon" aria-hidden="true">⚡</div>
-            <h3>1000M 光纖入屋寬頻</h3>
-            <p>性價比之選，適合一般 2 至 4 人香港家庭。輕鬆應付日常上網、高清煲劇、功課學習及智能家居裝置連接。</p>
+            <div class="service-top">
+              <div class="service-icon" aria-hidden="true">⚡</div>
+              <span class="service-price-pill">月費低至 <strong>$108</strong> 起</span>
+            </div>
+            <h3>家居寬頻</h3>
+            <p class="service-subtitle">1000M / 2500M 光纖及 5G 寬頻方案</p>
+            <div class="service-feature-label">計劃特色</div>
+            <ul class="service-features">
+              <li>豁免標準安裝費</li>
+              <li>一次性搬遷費豁免</li>
+              <li>全面覆蓋公屋、居屋、私樓及村屋</li>
+            </ul>
+            <a href="https://wa.me/85259247345?text=你好！我想向電訊部落查詢【家居寬頻（1000M/2500M/5G）】覆蓋及優惠。" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              查詢家居寬頻優惠
+            </a>
           </article>
 
+          <!-- 2. Now TV -->
           <article class="service-card">
-            <div class="service-icon" aria-hidden="true">🚀</div>
-            <h3>2500M 極速光纖寬頻</h3>
-            <p>配備 2.5Gbps 獨立光纖頻寬，猶如多線行車高速公路。適合多人同時在家工作、4K/8K 串流、大型遊戲下載及直播主。</p>
+            <div class="service-top">
+              <div class="service-icon" aria-hidden="true">📺</div>
+              <span class="service-price-pill">月費低至 <strong>$68</strong> 起</span>
+            </div>
+            <h3>Now TV</h3>
+            <p class="service-subtitle">頂級體育賽事及環球影視娛樂</p>
+            <div class="service-feature-label">計劃特色</div>
+            <ul class="service-features">
+              <li>五大聯賽（英超、西甲、德甲、法甲、意甲）</li>
+              <li>緊貼人氣中日韓台劇集</li>
+              <li>精選亞洲及歐美賣座電影</li>
+            </ul>
+            <a href="https://wa.me/85259247345?text=你好！我想向電訊部落查詢【Now TV 體育及影視組合】最新優惠。" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              查詢 Now TV 組合
+            </a>
           </article>
 
+          <!-- 3. 手機轉台 -->
           <article class="service-card">
-            <div class="service-icon" aria-hidden="true">📡</div>
-            <h3>全屋 Wi-Fi 7 / Mesh 覆蓋</h3>
-            <p>解決香港單位主力牆阻擋訊號問題。提供專業路由器選購及擺位建議，確保客廳、睡房甚至洗手間都收爆格。</p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">📱</div>
-            <h3>5G 流動通訊及家庭組合</h3>
-            <p>寬頻客戶專享 5G 攜號轉台（MNP）優惠，支援中港澳大灣區共用數據，一個賬戶輕鬆管理全家通訊需要。</p>
+            <div class="service-top">
+              <div class="service-icon" aria-hidden="true">📱</div>
+              <span class="service-price-pill">月費低至 <strong>$98</strong> 起</span>
+            </div>
+            <h3>手機轉台</h3>
+            <p class="service-subtitle">極速 5G 網絡・全港覆蓋</p>
+            <div class="service-feature-label">計劃特色</div>
+            <ul class="service-features">
+              <li>支援開新號碼 / 攜號轉台（MNP）</li>
+              <li>免門市排隊、專人安排送貨</li>
+              <li>提早鎖定優惠，舊約到期先轉台</li>
+            </ul>
+            <a href="https://wa.me/85259247345?text=你好！我想向電訊部落查詢【5G 手機轉台 / 開新號碼】最新優惠。" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              查詢手機轉台優惠
+            </a>
           </article>
         </div>
       </div>
     </section>
-
+    
     <!-- 3. 價錢／計劃 (表格顯示) -->
     <section id="pricing">
       <div class="container">
