@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>寬頻計劃 | 電訊部落 TELECOM TRIBE | 1000M / 2500M F5G-A / 5G 寬頻</title>
+
+  <meta name="description" content="電訊部落 TELECOM TRIBE 家居寬頻計劃一覽：1000M 光纖寬頻 $108 起、2500M F5G-A 超級寬頻 $148 起、5G 寬頻 $108 起（14 日免費試用）。專人 WhatsApp 查詢覆蓋及安排安裝。">
+  <meta name="keywords" content="電訊部落, TELECOM TRIBE, 寬頻計劃, 1000M寬頻, 2500M寬頻, F5G-A超級寬頻, 5G寬頻, 14日免費試用, 香港寬頻優惠">
+  <meta name="author" content="Benny | 電訊部落 TELECOM TRIBE">
+
+  <style>
+    /* =========================================
+       1. CSS 變數與基礎設定（沿用全站統一風格）
+       ========================================= */
+    :root {
+      --primary: #006b5b;
+      --primary-dark: #004d40;
+      --accent: #00897b;
+      --whatsapp: #1ebe57;
+      --whatsapp-dark: #158f40;
+      --bg-light: #f4f7fb;
+      --bg-white: #ffffff;
+      --text-main: #172b4d;
+      --text-muted: #42526e;
+      --border-color: #dfe1e6;
+      --shadow-sm: 0 2px 8px rgba(9, 30, 66, 0.08);
+      --shadow-md: 0 8px 24px rgba(9, 30, 66, 0.12);
+      --radius: 12px;
+      --max-width: 1140px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang HK", "Microsoft JhengHei", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-white);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    section {
+      padding: 68px 0;
+    }
+
+    .section-alt {
+      background-color: var(--bg-light);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 44px;
+    }
+
+    .section-header h2 {
+      font-size: 2rem;
+      color: var(--text-main);
+      margin-bottom: 10px;
+      font-weight: 800;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+    .btn-primary:hover {
+      background-color: var(--primary-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-whatsapp {
+      background-color: var(--whatsapp);
+      color: #ffffff;
+    }
+    .btn-whatsapp:hover {
+      background-color: var(--whatsapp-dark);
+      transform: translateY(-1px);
+    }
+
+    /* =========================================
+       2. 頂部導覽列
+       ========================================= */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 800;
+      font-size: 1.15rem;
+      line-height: 1.15;
+    }
+
+    .brand img {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--primary);
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-menu a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    .nav-menu a:hover,
+    .nav-menu a.active {
+      color: var(--primary);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 8px 10px;
+      cursor: pointer;
+      color: var(--text-main);
+    }
+
+    /* =========================================
+       3. 頁面橫幅 (Page Banner)
+       ========================================= */
+    .page-hero {
+      background: linear-gradient(135deg, #072c2a 0%, #006b5b 65%, #0052cc 100%);
+      color: #ffffff;
+      padding: 56px 0;
+      text-align: center;
+    }
+
+    .page-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .page-hero h1 {
+      font-size: 2.3rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .page-hero p {
+      color: #e6fffb;
+      font-size: 1.08rem;
+      max-width: 620px;
+      margin: 0 auto;
+    }
+
+    /* =========================================
+       4. 寬頻計劃 3 欄卡片 (Broadband Plans)
+       ========================================= */
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .plan-card {
+      position: relative;
+      background: var(--bg-white);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 32px 26px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .plan-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .plan-card.featured {
+      border: 2px solid var(--primary);
+      box-shadow: var(--shadow-md);
+    }
+
+    .plan-ribbon {
+      position: absolute;
+      top: -13px;
+      right: 20px;
+      background: #ffab00;
+      color: #172b4d;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 50px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    }
+
+    .plan-tag {
+      display: inline-block;
+      align-self: flex-start;
+      background: #e0f2f1;
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+
+    .plan-card h3 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .plan-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .plan-price-box {
+      background: #f8fafd;
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 20px;
+    }
+
+    .plan-price-label {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .plan-price {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.1;
+    }
+
+    .plan-price small {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .plan-feature-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .plan-features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      margin-bottom: 26px;
+      flex-grow: 1;
+    }
+
+    .plan-features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 0.96rem;
+      color: var(--text-main);
+      line-height: 1.45;
+    }
+
+    .plan-features li::before {
+      content: "✓";
+      color: var(--primary);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .plan-card .btn {
+      width: 100%;
+      margin-top: auto;
+    }
+
+    .plans-note {
+      margin-top: 20px;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* =========================================
+       5. 申請流程 (3 步驟橫向卡片)
+       ========================================= */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .step-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+      position: relative;
+    }
+
+    .step-number {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 1.25rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+      box-shadow: 0 4px 10px rgba(0, 107, 91, 0.25);
+    }
+
+    .step-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 10px;
+      color: var(--text-main);
+    }
+
+    .step-card p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    /* =========================================
+       6. 常見問題 (FAQ 手風琴)
+       ========================================= */
+    .faq-list {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background: var(--bg-white);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 24px;
+      text-align: left;
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--text-main);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .faq-question:hover {
+      background-color: #f8fafd;
+    }
+
+    .faq-icon {
+      font-size: 1.3rem;
+      color: var(--primary);
+      transition: transform 0.25s ease;
+      flex-shrink: 0;
+    }
+
+    .faq-item.active .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      padding: 0 24px;
+      color: var(--text-muted);
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 400px;
+      padding-bottom: 20px;
+    }
+
+    /* =========================================
+       7. 聯絡方法與快速地址查詢
+       ========================================= */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .contact-card,
+    .quick-form {
+      background: var(--bg-white);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 30px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-card {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .info-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .info-badge {
+      background: #e0f2f1;
+      color: var(--primary);
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 1.2rem;
+    }
+
+    .info-row a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text-main);
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #c1c7d0;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-family: inherit;
+      color: var(--text-main);
+      background-color: #ffffff;
+    }
+
+    /* =========================================
+       8. 頁尾與懸浮 WhatsApp 按鈕
+       ========================================= */
+    footer {
+      background-color: #072c2a;
+      color: #b2dfdb;
+      padding: 36px 0;
+      text-align: center;
+      font-size: 0.92rem;
+    }
+
+    .floating-wa {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 950;
+      background-color: var(--whatsapp);
+      color: #ffffff;
+      padding: 14px 20px;
+      border-radius: 50px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+      text-decoration: none;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .floating-wa:hover {
+      background-color: var(--whatsapp-dark);
+      transform: scale(1.04);
+    }
+
+    /* =========================================
+       9. 響應式斷點
+       ========================================= */
+    @media (max-width: 900px) {
+      .plans-grid,
+      .steps-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .page-hero h1 {
+        font-size: 1.9rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-menu {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: #ffffff;
+        flex-direction: column;
+        padding: 20px;
+        border-bottom: 1px solid var(--border-color);
+        box-shadow: var(--shadow-md);
+        gap: 16px;
+      }
+
+      .nav-menu.open {
+        display: flex;
+      }
+
+      section {
+        padding: 52px 0;
+      }
+
+      .floating-wa span {
+        display: none;
+      }
+      .floating-wa {
+        padding: 14px;
+        border-radius: 50%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 頂部導覽列 -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand" aria-label="電訊部落 TELECOM TRIBE 返回首頁">
+        <img src="logo.jpg" alt="電訊部落 TELECOM TRIBE Logo">
+        <span class="brand-text">
+          <span>電訊部落</span>
+          <span class="brand-sub">TELECOM TRIBE</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMenu" aria-label="開啟主選單">
+        ☰ 選單
+      </button>
+
+      <nav aria-label="主要導覽">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html#services">服務一覽</a></li>
+          <li><a href="broadband.html" class="active" aria-current="page">寬頻計劃</a></li>
+          <li><a href="#steps">申請流程</a></li>
+          <li><a href="#faq">常見問題</a></li>
+          <li><a href="#contact">聯絡查詢</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 頁面頂部橫幅 -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-badge">HKT 官方銷售團隊 • 網上行 Netvigator / 5G 寬頻</span>
+        <h1>精選家居寬頻計劃</h1>
+        <p>由極速光纖入屋到免拉線 5G 寬頻，明碼實價，專人幫你查覆蓋、對合約期同安排上門安裝。</p>
+      </div>
+    </section>
+
+    <!-- 1. 三款寬頻計劃 -->
+    <section id="plans">
+      <div class="container">
+        <div class="section-header">
+          <h2>揀選最適合你屋企嘅上網方案</h2>
+          <p>所有計劃均享專人一對一跟進，歡迎按你嘅大廈類型查詢專屬優惠。</p>
+        </div>
+
+        <div class="plans-grid">
+          <!-- Plan 1: 1000M -->
+          <article class="plan-card">
+            <span class="plan-tag">高性價比・家庭之選</span>
+            <h3>1000M 光纖寬頻</h3>
+            <p class="plan-desc">穩定高速光纖入屋，日常煲劇、上堂、在家工作輕鬆應付。</p>
+
+            <div class="plan-price-box">
+              <span class="plan-price-label">平均月費低至</span>
+              <div class="plan-price">$108 <small>/ 月起</small></div>
+            </div>
+
+            <div class="plan-feature-title">計劃特色</div>
+            <ul class="plan-features">
+              <li>36 個月合約</li>
+              <li>免安裝費用</li>
+              <li>包一次搬運</li>
+              <li>送家居電話</li>
+              <li>送 Now TV App（探索組合）</li>
+            </ul>
+
+            <a href="https://wa.me/85259247345?text=你好！我想查詢【1000M 光纖寬頻 ($108起)】嘅大廈覆蓋同優惠詳情。" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              💬 WhatsApp 查詢 1000M
+            </a>
+          </article>
+
+          <!-- Plan 2: 2500M (熱選推薦) -->
+          <article class="plan-card featured">
+            <span class="plan-ribbon">🔥 熱選推薦</span>
+            <span class="plan-tag">F5G-A 超級寬頻</span>
+            <h3>2500M 光纖寬頻</h3>
+            <p class="plan-desc">新世代 F5G-A 超低延遲極速頻寬，多人同時 4K 串流、打機零搶線。</p>
+
+            <div class="plan-price-box">
+              <span class="plan-price-label">平均月費低至</span>
+              <div class="plan-price">$148 <small>/ 月起</small></div>
+            </div>
+
+            <div class="plan-feature-title">計劃特色</div>
+            <ul class="plan-features">
+              <li>36 個月合約</li>
+              <li><strong>F5G-A 超級寬頻</strong></li>
+              <li>免安裝費用</li>
+              <li>包一次搬運</li>
+              <li>送家居電話</li>
+              <li>送 Now TV App（探索組合）</li>
+            </ul>
+
+            <a href="https://wa.me/85259247345?text=你好！我想查詢【2500M F5G-A 超級寬頻 ($148起)】嘅大廈覆蓋同優惠詳情。" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              💬 WhatsApp 查詢 2500M
+            </a>
+          </article>
+
+          <!-- Plan 3: 5G 寬頻 -->
+          <article class="plan-card">
+            <span class="plan-tag">免拉線・租客 / 村屋救星</span>
+            <h3>5G 家居寬頻</h3>
+            <p class="plan-desc">無需等待師傅拉光纖入屋，插電即用，搬屋帶走一樣方便。</p>
+
+            <div class="plan-price-box">
+              <span class="plan-price-label">平均月費低至</span>
+              <div class="plan-price">$108 <small>/ 月起</small></div>
+            </div>
+
+            <div class="plan-feature-title">計劃特色</div>
+            <ul class="plan-features">
+              <li>36 個月合約</li>
+              <li>免拉線</li>
+              <li>即插即用</li>
+              <li><strong>14 日免費試用</strong></li>
+            </ul>
+
+            <a href="https://wa.me/85259247345?text=你好！我想查詢【5G 家居寬頻 ($108起 / 14日免費試用)】嘅覆蓋同優惠詳情。" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              💬 WhatsApp 查詢 5G 寬頻
+            </a>
+          </article>
+        </div>
+
+        <p class="plans-note">* 註：以上月費及優惠視乎大廈類型（公屋／居屋／私樓／村屋）及推廣期條款而定，歡迎提供地區查詢最新回贈。</p>
+      </div>
+    </section>
+
+    <!-- 2. 申請流程 -->
+    <section id="steps" class="section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>簡單 3 步・輕鬆搞掂申請流程</h2>
+          <p>唔使去門市排長龍，全程手機 WhatsApp 辦妥，快靚正安排上網。</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <h3>WhatsApp 查詢</h3>
+            <p>發送你嘅<strong>大廈名稱或地區</strong>，專員即時為你查核光纖／5G 網絡覆蓋及最新屋苑專屬優惠。</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <h3>揀計劃</h3>
+            <p>根據屋企人數、上網習慣及舊約到期日，幫你配對最抵玩嘅 1000M、2500M 或 5G 寬頻方案並完成登記。</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <h3>約時間安裝</h3>
+            <p>自選方便嘅上門安裝時段（5G 寬頻更可安排專人送貨），無縫銜接舊約，開通即刻暢享極速上網。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 常見問題 -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-header">
+          <h2>寬頻計劃常見問題 (FAQ)</h2>
+          <p>解答申請 1000M、2500M F5G-A 及 5G 家居寬頻時最常見嘅疑問。</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>1. 2500M「F5G-A 超級寬頻」同普通光纖寬頻有咩分別？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>F5G-A 採用新一代全光纖網絡技術，除咗提供高達 2500Mbps 獨立上下載頻寬之外，網絡時延（Latency）更低、穩定性更高。即使屋企幾個人同時開 4K 串流、視像會議、雲端備份或打電競遊戲，都可以保持極致流暢唔窒機。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>2. 5G 家居寬頻嘅「14 日免費試用」係點運作？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>登記 5G 家居寬頻後，喺指定 14 日試用期內你可以將 5G 路由器放喺屋企實際位置測試網速同訊號表現。如果試用期間覺得訊號未如理想，只要按條款交還完整設備即可取消合約，安心試清楚先決定。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>3. 我屋企現有寬頻仲未到期，可以提早登記鎖定優惠嗎？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>可以！一般建議喺現有合約到期前 <strong>1 至 3 個月</strong> 聯絡我哋預先鎖定優惠，我哋會幫你安排喺舊約到期前幾日安裝新寬頻，確保新舊線路無縫銜接，唔會斷網亦唔會白交雙重月費。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>4. 計劃附送嘅「Now TV App（探索組合）」點樣睇？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>無需額外裝機頂盒，只要喺智能電視、手機或平板電腦下載 <strong>Now TV App</strong> 並登入賬戶，就可以即時收看探索組合內嘅精選紀錄片、綜藝及資訊節目，隨時隨地想睇就睇。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>5. 合約期內如果搬屋，「包一次搬運」點樣安排？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>1000M 及 2500M 光纖寬頻計劃均包含一次免費搬遷服務（原價一般需數百元搬遷費）。只要新居地址同樣有光纖網絡覆蓋，提前通知預約師傅上門過線即可，無需重新簽訂昂貴新約。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 聯絡方法 -->
+    <section id="contact" class="section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>立即聯絡專員查詢覆蓋</h2>
+          <p>想知你住嘅大廈做唔做到 $108 / $148 優惠價？直接搵 Benny 幫你一查即知！</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="info-row">
+              <div class="info-badge" aria-hidden="true">💬</div>
+              <div>
+                <strong>WhatsApp 即時查詢專線（最快回覆）</strong>
+                <p style="margin: 4px 0 10px; color: var(--text-muted);">+852 5924 7345（服務時間：10:00 – 22:00）</p>
+                <a href="https://wa.me/85259247345?text=你好 Benny！我想查詢寬頻計劃大廈覆蓋及最新優惠。" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" style="color: #ffffff;">
+                  開啟 WhatsApp 對話
+                </a>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-badge" aria-hidden="true">📞</div>
+              <div>
+                <strong>專員熱線</strong>
+                <p><a href="tel:+85259247345">+852 5924 7345</a>（Benny｜HKT 官方銷售團隊）</p>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-badge" aria-hidden="true">✉️</div>
+              <div>
+                <strong>電郵查詢</strong>
+                <p><a href="mailto:sales@telecomtribe.hk">sales@telecomtribe.hk</a></p>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-badge" aria-hidden="true">🏠</div>
+              <div>
+                <strong>服務範圍</strong>
+                <p style="color: var(--text-muted);">全港 18 區公屋、居屋、私人屋苑及村屋（支援網上遙距登記，免門市排隊）</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="quick-form" id="quickWaForm" aria-label="快速 WhatsApp 查詢覆蓋表格">
+            <h3 style="font-size: 1.35rem; margin-bottom: 8px;">一鍵發送地址查覆蓋</h3>
+            <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 18px;">填好以下資料，按掣即自動帶入資料開啟 WhatsApp 對話：</p>
+
+            <div class="form-group">
+              <label for="qName">稱呼</label>
+              <input type="text" id="qName" placeholder="例如：陳先生 / 李小姐" required>
+            </div>
+
+            <div class="form-group">
+              <label for="qPlan">感興趣嘅寬頻計劃</label>
+              <select id="qPlan">
+                <option value="2500M F5G-A 超級寬頻 ($148起)">2500M F5G-A 超級寬頻（$148 起・熱選）</option>
+                <option value="1000M 光纖寬頻 ($108起)">1000M 光纖寬頻（$108 起）</option>
+                <option value="5G 家居寬頻 ($108起 / 14日試用)">5G 家居寬頻（$108 起・14 日免費試用）</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="qAddress">安裝地區及屋苑 / 大廈名稱</label>
+              <input type="text" id="qAddress" placeholder="例如：將軍澳坑口 / 沙田第一城" required>
+            </div>
+
+            <button type="submit" class="btn btn-whatsapp" style="width: 100%; font-size: 1.05rem;">
+              💬 傳送至 WhatsApp 查詢
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 頁尾 -->
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="currentYear"></span> 電訊部落 TELECOM TRIBE. 版權所有。</p>
+      <p style="margin-top: 6px; font-size: 0.85rem;">HKT 官方銷售團隊 • 本網頁提供之計劃詳情及價格僅供參考，所有服務受相關電訊服務供應商之條款及細則約束。</p>
+    </div>
+  </footer>
+
+  <!-- 右下角懸浮 WhatsApp 按鈕 -->
+  <a href="https://wa.me/85259247345?text=你好 Benny！我想查詢寬頻計劃大廈覆蓋及最新優惠。" target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="透過 WhatsApp 聯絡專員">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+    <span>WhatsApp 查詢</span>
+  </a>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // 1. 自動更新頁尾年份
+      document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+      // 2. 手機版選單切換
+      const menuToggle = document.getElementById('menuToggle');
+      const navMenu = document.getElementById('navMenu');
+
+      menuToggle.addEventListener('click', function () {
+        const isOpen = navMenu.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      navMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navMenu.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // 3. FAQ 手風琴
+      document.querySelectorAll('.faq-question').forEach(button => {
+        button.addEventListener('click', function () {
+          const item = this.closest('.faq-item');
+          const isActive = item.classList.toggle('active');
+          this.setAttribute('aria-expanded', String(isActive));
+        });
+      });
+
+      // 4. 一鍵帶資料開啟 WhatsApp
+      const quickWaForm = document.getElementById('quickWaForm');
+      quickWaForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('qName').value.trim();
+        const plan = document.getElementById('qPlan').value;
+        const address = document.getElementById('qAddress').value.trim();
+
+        const msg = `你好 Benny！我係 ${name}，想查詢【${plan}】大廈覆蓋及最新優惠。\n安裝地區／屋苑：${address}`;
+        const waUrl = `https://wa.me/85259247345?text=${encodeURIComponent(msg)}`;
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      });
+    });
+  </script>
+</body>
+</html>
