@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Now TV 體育及娛樂組合 | 電訊部落 TELECOM TRIBE | 英超・歐聯・F1・HBO Max</title>
+
+  <meta name="description" content="電訊部落 TELECOM TRIBE Now TV 精選組合：六星體育及歐美星級娛樂組合 $328、三重足球組合 $248 起、Now 星級娛樂精選 $148、NBA 組合 $68、beIN SPORTS Super $148、網球組合 $98。專人 WhatsApp 查詢最新優惠！">
+  <meta name="keywords" content="電訊部落, TELECOM TRIBE, Now TV優惠, 六星體育, 三重足球組合, 英超直播, 歐聯直播, F1直播, NBA組合, HBO Max">
+  <meta name="author" content="Benny | 電訊部落 TELECOM TRIBE">
+
+  <style>
+    /* =========================================
+       1. CSS 變數與基礎設定（全站統一風格）
+       ========================================= */
+    :root {
+      --primary: #006b5b;
+      --primary-dark: #004d40;
+      --accent: #00897b;
+      --whatsapp: #1ebe57;
+      --whatsapp-dark: #158f40;
+      --bg-light: #f4f7fb;
+      --bg-white: #ffffff;
+      --text-main: #172b4d;
+      --text-muted: #42526e;
+      --border-color: #dfe1e6;
+      --shadow-sm: 0 2px 8px rgba(9, 30, 66, 0.08);
+      --shadow-md: 0 8px 24px rgba(9, 30, 66, 0.12);
+      --radius: 12px;
+      --max-width: 1140px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang HK", "Microsoft JhengHei", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-white);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    section {
+      padding: 68px 0;
+    }
+
+    .section-alt {
+      background-color: var(--bg-light);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 44px;
+    }
+
+    .section-header h2 {
+      font-size: 2rem;
+      color: var(--text-main);
+      margin-bottom: 10px;
+      font-weight: 800;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+    .btn-primary:hover {
+      background-color: var(--primary-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-whatsapp {
+      background-color: var(--whatsapp);
+      color: #ffffff;
+    }
+    .btn-whatsapp:hover {
+      background-color: var(--whatsapp-dark);
+      transform: translateY(-1px);
+    }
+
+    /* =========================================
+       2. 頂部導覽列
+       ========================================= */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 800;
+      font-size: 1.15rem;
+      line-height: 1.15;
+    }
+
+    .brand img {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--primary);
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-menu a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    .nav-menu a:hover,
+    .nav-menu a.active {
+      color: var(--primary);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 8px 10px;
+      cursor: pointer;
+      color: var(--text-main);
+    }
+
+    /* =========================================
+       3. 頁面頂部橫幅 (Page Hero)
+       ========================================= */
+    .page-hero {
+      background: linear-gradient(135deg, #072c2a 0%, #006b5b 60%, #0052cc 100%);
+      color: #ffffff;
+      padding: 58px 0;
+      text-align: center;
+    }
+
+    .page-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .page-hero h1 {
+      font-size: 2.3rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .page-hero p {
+      color: #e6fffb;
+      font-size: 1.08rem;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    /* =========================================
+       4. 6 款 Now TV 計劃卡片 (附圖片區)
+       ========================================= */
+    .nowtv-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .nowtv-card {
+      position: relative;
+      background: var(--bg-white);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .nowtv-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .nowtv-card.featured {
+      border: 2px solid var(--primary);
+      box-shadow: var(--shadow-md);
+    }
+
+    .nowtv-ribbon {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      z-index: 2;
+      background: #ffab00;
+      color: #172b4d;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 5px 12px;
+      border-radius: 50px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+    }
+
+    /* 計劃配圖容器（預設漸變底色，放入真實圖片後自動滿版裁切） */
+    .plan-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: linear-gradient(135deg, #072c2a 0%, #006b5b 65%, #0052cc 100%);
+      overflow: hidden;
+    }
+
+    .plan-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .plan-media-tag {
+      position: absolute;
+      bottom: 10px;
+      left: 12px;
+      background: rgba(7, 44, 42, 0.85);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      backdrop-filter: blur(4px);
+    }
+
+    .plan-body {
+      padding: 24px 22px 26px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .plan-body h3 {
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 12px;
+      line-height: 1.35;
+    }
+
+    .plan-price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      background: #f8fafd;
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+    }
+
+    .plan-price-label {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .plan-price {
+      font-size: 1.9rem;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1;
+    }
+
+    .plan-price small {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .plan-feature-title {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .plan-features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-bottom: 24px;
+      flex-grow: 1;
+    }
+
+    .plan-features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 0.93rem;
+      color: var(--text-main);
+      line-height: 1.45;
+    }
+
+    .plan-features li::before {
+      content: "✓";
+      color: var(--primary);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .plan-body .btn {
+      width: 100%;
+      margin-top: auto;
+    }
+
+    .plans-note {
+      margin-top: 22px;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* =========================================
+       5. 六星級體育 vs 三重足球 詳細比較表
+       ========================================= */
+    .table-responsive {
+      width: 100%;
+      overflow-x: auto;
+      background: var(--bg-white);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border-color);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 680px;
+      text-align: left;
+    }
+
+    th, td {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border-color);
+      vertical-align: middle;
+    }
+
+    thead th {
+      background-color: #072c2a;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    thead th.highlight-col {
+      background-color: var(--primary);
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #fafbfc;
+    }
+
+    tbody th {
+      font-weight: 700;
+      color: var(--text-main);
+      width: 24%;
+    }
+
+    .cmp-yes {
+      color: #006644;
+      font-weight: 700;
+    }
+
+    .cmp-no {
+      color: #8993a4;
+    }
+
+    .badge-hot {
+      display: inline-block;
+      background: #ffab00;
+      color: #172b4d;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    /* =========================================
+       6. 申請流程 (3 步驟)
+       ========================================= */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .step-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+    }
+
+    .step-number {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 1.25rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+      box-shadow: 0 4px 10px rgba(0, 107, 91, 0.25);
+    }
+
+    .step-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 10px;
+      color: var(--text-main);
+    }
+
+    .step-card p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    /* =========================================
+       7. 常見問題 (FAQ)
+       ========================================= */
+    .faq-list {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background: var(--bg-white);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 24px;
+      text-align: left;
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--text-main);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .faq-question:hover {
+      background-color: #f8fafd;
+    }
+
+    .faq-icon {
+      font-size: 1.3rem;
+      color: var(--primary);
+      transition: transform 0.25s ease;
+      flex-shrink: 0;
+    }
+
+    .faq-item.active .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      padding: 0 24px;
+      color: var(--text-muted);
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 400px;
+      padding-bottom: 20px;
+    }
+
+    /* =========================================
+       8. 聯絡方法與快速查詢
+       ========================================= */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .contact-card,
+    .quick-form {
+      background: var(--bg-white);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 30px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-card {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .info-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .info-badge {
+      background: #e0f2f1;
+      color: var(--primary);
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 1.2rem;
+    }
+
+    .info-row a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text-main);
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #c1c7d0;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-family: inherit;
+      color: var(--text-main);
+      background-color: #ffffff;
+    }
+
+    /* =========================================
+       9. 頁尾與懸浮 WhatsApp 按鈕
+       ========================================= */
+    footer {
+      background-color: #072c2a;
+      color: #b2dfdb;
+      padding: 36px 0;
+      text-align: center;
+      font-size: 0.92rem;
+    }
+
+    .floating-wa {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 950;
+      background-color: var(--whatsapp);
+      color: #ffffff;
+      padding: 14px 20px;
+      border-radius: 50px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+      text-decoration: none;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .floating-wa:hover {
+      background-color: var(--whatsapp-dark);
+      transform: scale(1.04);
+    }
+
+    /* =========================================
+       10. 響應式斷點
+       ========================================= */
+    @media (max-width: 1024px) {
+      .nowtv-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nowtv-grid,
+      .steps-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .page-hero h1 {
+        font-size: 1.9rem;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-menu {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: #ffffff;
+        flex-direction: column;
+        padding: 20px;
+        border-bottom: 1px solid var(--border-color);
+        box-shadow: var(--shadow-md);
+        gap: 16px;
+      }
+
+      .nav-menu.open {
+        display: flex;
+      }
+
+      section {
+        padding: 52px 0;
+      }
+
+      .floating-wa span {
+        display: none;
+      }
+      .floating-wa {
+        padding: 14px;
+        border-radius: 50%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 頂部導覽列 -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand" aria-label="電訊部落 TELECOM TRIBE 返回首頁">
+        <img src="logo.jpg" alt="電訊部落 TELECOM TRIBE Logo">
+        <span class="brand-text">
+          <span>電訊部落</span>
+          <span class="brand-sub">TELECOM TRIBE</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMenu" aria-label="開啟主選單">
+        ☰ 選單
+      </button>
+
+      <nav aria-label="主要導覽">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html#services">服務一覽</a></li>
+          <li><a href="broadband.html">寬頻計劃</a></li>
+          <li><a href="nowtv.html" class="active" aria-current="page">Now TV</a></li>
+          <li><a href="#compare">組合比較</a></li>
+          <li><a href="#steps">申請流程</a></li>
+          <li><a href="#faq">常見問題</a></li>
+          <li><a href="#contact">聯絡查詢</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 頁面頂部橫幅 -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-badge">HKT 官方銷售團隊 • Now TV 體育及影視娛樂</span>
+        <h1>Now TV 精選體育及娛樂組合</h1>
+        <p>英超、五大聯賽、歐聯、F1、NBA、網球大滿貫，以至 HBO Max 荷里活猛片及中日韓劇集，支援機頂盒及 Now TV App 隨時隨地收看。</p>
+      </div>
+    </section>
+
+    <!-- 1. 六款 Now TV 計劃（每卡配一張圖片） -->
+    <section id="plans">
+      <div class="container">
+        <div class="section-header">
+          <h2>揀選你的專屬 Now TV 娛樂方案</h2>
+          <p>獨立訂購或配搭網上行家居寬頻均有專屬優惠，歡迎向專員查詢最新禮遇。</p>
+        </div>
+
+        <div class="nowtv-grid">
+          <!-- Plan 1: 六星體育及歐美星級娛樂組合 -->
+          <article class="nowtv-card featured">
+            <span class="nowtv-ribbon">🔥 旗艦全包・熱選</span>
+            <div class="plan-media">
+              <img src="plan-6star.jpg" alt="六星體育及歐美星級娛樂組合">
+              <span class="plan-media-tag">全能體育 + 歐美娛樂</span>
+            </div>
+            <div class="plan-body">
+              <h3>六星體育及歐美星級娛樂組合</h3>
+              <div class="plan-price-row">
+                <span class="plan-price-label">優惠月費</span>
+                <div class="plan-price">$328 <small>/ 月</small></div>
+              </div>
+              <div class="plan-feature-title">計劃特色</div>
+              <ul class="plan-features">
+                <li>24 / 36 個月合約</li>
+                <li><strong>五大聯賽：</strong>英超、西甲、意甲、法甲、德甲</li>
+                <li><strong>歐洲賽：</strong>歐聯、歐霸、歐協聯</li>
+                <li><strong>賽車與網球：</strong>F1、Moto GP、網球大滿貫（澳網、法網、溫布頓）</li>
+                <li><strong>世界體壇：</strong>世界桌球巡迴賽、PGA 巡迴賽、羽毛球 BWF、乒乓球 WTT 及 NFL</li>
+              </ul>
+              <a href="https://wa.me/85259247345?text=你好 Benny！我想查詢【六星體育及歐美星級娛樂組合 ($328)】最新優惠詳情。" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                💬 WhatsApp 查詢此組合
+              </a>
+            </div>
+          </article>
+
+          <!-- Plan 2: 三重足球組合 -->
+          <article class="nowtv-card">
+            <div class="plan-media">
+              <img src="plan-football3.jpg" alt="三重足球組合">
+              <span class="plan-media-tag">英超西甲・球迷精選</span>
+            </div>
+            <div class="plan-body">
+              <h3>三重足球組合</h3>
+              <div class="plan-price-row">
+                <span class="plan-price-label">優惠月費</span>
+                <div class="plan-price">$248 <small>/ 月起</small></div>
+              </div>
+              <div class="plan-feature-title">計劃特色</div>
+              <ul class="plan-features">
+                <li>24 / 36 個月合約</li>
+                <li>英超及西甲精選直播賽事</li>
+                <li>曼聯官方頻道 MUTV</li>
+                <li>包含賽馬台直播及資訊</li>
+              </ul>
+              <a href="https://wa.me/85259247345?text=你好 Benny！我想查詢【三重足球組合 ($248起)】最新優惠詳情。" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                💬 WhatsApp 查詢此組合
+              </a>
+            </div>
+          </article>
+
+          <!-- Plan 3: Now 星級娛樂精選 -->
+          <article class="nowtv-card">
+            <div class="plan-media">
+              <img src="plan-entertainment.jpg" alt="Now 星級娛樂精選">
+              <span class="plan-media-tag">全家煲劇・電影綜藝</span>
+            </div>
+            <div class="plan-body">
+              <h3>Now 星級娛樂精選</h3>
+              <div class="plan-price-row">
+                <span class="plan-price-label">優惠月費</span>
+                <div class="plan-price">$148 <small>/ 月</small></div>
+              </div>
+              <div class="plan-feature-title">計劃特色</div>
+              <ul class="plan-features">
+                <li>24 / 36 個月合約</li>
+                <li>提供 44 條直播頻道及 22 個自選服務</li>
+                <li>附送 <strong>HBO Max</strong> 應用程式</li>
+                <li>荷里活及亞洲熱門猛片</li>
+                <li>中日韓電視劇及人氣綜藝節目</li>
+                <li>日本動畫及精選紀實節目</li>
+              </ul>
+              <a href="https://wa.me/85259247345?text=你好 Benny！我想查詢【Now 星級娛樂精選 ($148)】最新優惠詳情。" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                💬 WhatsApp 查詢此組合
+              </a>
+            </div>
+          </article>
+
+          <!-- Plan 4: NBA 組合 -->
+          <article class="nowtv-card">
+            <div class="plan-media">
+              <img src="plan-nba.jpg" alt="NBA 組合">
+              <span class="plan-media-tag">籃球迷必備・入門首選</span>
+            </div>
+            <div class="plan-body">
+              <h3>NBA 組合</h3>
+              <div class="plan-price-row">
+                <span class="plan-price-label">優惠月費</span>
+                <div class="plan-price">$68 <small>/ 月</small></div>
+              </div>
+              <div class="plan-feature-title">計劃特色</div>
+              <ul class="plan-features">
+                <li>24 / 36 個月合約</li>
+                <li>精選 NBA 直播賽事</li>
+                <li>覆蓋常規賽、NBA 盃、明星賽及季後賽</li>
+              </ul>
+              <a href="https://wa.me/85259247345?text=你好 Benny！我想查詢【NBA 組合 ($68)】最新優惠詳情。" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                💬 WhatsApp 查詢此組合
+              </a>
+            </div>
+          </article>
+
+          <!-- Plan 5: beIN SPORTS Super 組合 -->
+          <article class="nowtv-card">
+            <div class="plan-media">
+              <img src="plan-beinsports.jpg" alt="beIN SPORTS Super 組合">
+              <span class="plan-media-tag">歐聯・F1・歐洲聯賽</span>
+            </div>
+            <div class="plan-body">
+              <h3>beIN SPORTS Super 組合</h3>
+              <div class="plan-price-row">
+                <span class="plan-price-label">優惠月費</span>
+                <div class="plan-price">$148 <small>/ 月</small></div>
+              </div>
+              <div class="plan-feature-title">計劃特色</div>
+              <ul class="plan-features">
+                <li>24 / 36 個月合約</li>
+                <li>F1 一級方程式世界錦標賽</li>
+                <li>歐洲賽（歐聯、歐霸、歐協聯）</li>
+                <li>意甲、法甲、德甲直播</li>
+                <li>網球大滿貫（澳網、法網）</li>
+              </ul>
+              <a href="https://wa.me/85259247345?text=你好 Benny！我想查詢【beIN SPORTS Super 組合 ($148)】最新優惠詳情。" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                💬 WhatsApp 查詢此組合
+              </a>
+            </div>
+          </article>
+
+          <!-- Plan 6: 網球組合 -->
+          <article class="nowtv-card">
+            <div class="plan-media">
+              <img src="plan-tennis.jpg" alt="網球組合">
+              <span class="plan-media-tag">ATP・WTA・大滿貫</span>
+            </div>
+            <div class="plan-body">
+              <h3>網球組合</h3>
+              <div class="plan-price-row">
+                <span class="plan-price-label">優惠月費</span>
+                <div class="plan-price">$98 <small>/ 月</small></div>
+              </div>
+              <div class="plan-feature-title">計劃特色</div>
+              <ul class="plan-features">
+                <li>24 / 36 個月合約</li>
+                <li>ATP 男子網球巡迴賽</li>
+                <li>WTA 女子網球巡迴賽</li>
+                <li>網球大滿貫（澳網、法網、溫布頓）</li>
+              </ul>
+              <a href="https://wa.me/85259247345?text=你好 Benny！我想查詢【網球組合 ($98)】最新優惠詳情。" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                💬 WhatsApp 查詢此組合
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <p class="plans-note">* 註：以上月費及頻道／賽事內容受 Now TV 推廣期條款及實際播放安排約束，配合網上行寬頻客戶可享額外組合折扣。</p>
+      </div>
+    </section>
+
+    <!-- 2. 六星級體育 vs 三重足球 詳細比較 -->
+    <section id="compare" class="section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>六星級體育 vs 三重足球 詳細比較</h2>
+          <p>兩大皇牌足球體育組合點揀好？一表睇清賽事覆蓋及月費性價比。</p>
+        </div>
+
+        <div class="table-responsive" role="region" aria-label="六星級體育與三重足球組合比較表" tabindex="0">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">比較項目</th>
+                <th scope="col" class="highlight-col">六星體育及歐美星級娛樂組合 <span class="badge-hot">全包首選</span></th>
+                <th scope="col">三重足球組合</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">參考月費（24/36個月）</th>
+                <td><strong style="font-size: 1.35rem; color: var(--primary);">$328</strong> / 月</td>
+                <td><strong style="font-size: 1.35rem; color: var(--text-main);">$248</strong> / 月起</td>
+              </tr>
+              <tr>
+                <th scope="row">英超及西甲</th>
+                <td class="cmp-yes">✓ 完整覆蓋（含 4K 指定直播）</td>
+                <td class="cmp-yes">✓ 完整覆蓋</td>
+              </tr>
+              <tr>
+                <th scope="row">意甲、法甲、德甲</th>
+                <td class="cmp-yes">✓ 齊集歐洲五大聯賽</td>
+                <td class="cmp-no">✕ 不包含</td>
+              </tr>
+              <tr>
+                <th scope="row">歐洲球會賽（歐聯／歐霸／歐協聯）</th>
+                <td class="cmp-yes">✓ 全部包含</td>
+                <td class="cmp-no">✕ 不包含</td>
+              </tr>
+              <tr>
+                <th scope="row">MUTV 曼聯官方頻道 / 賽馬台</th>
+                <td>視乎附加頻道配置（歡迎查詢）</td>
+                <td class="cmp-yes">✓ 包含 MUTV 及賽馬台</td>
+              </tr>
+              <tr>
+                <th scope="row">F1 / Moto GP 賽車</th>
+                <td class="cmp-yes">✓ F1 及 Moto GP 全季賽事</td>
+                <td class="cmp-no">✕ 不包含</td>
+              </tr>
+              <tr>
+                <th scope="row">網球大滿貫（澳網／法網／溫布頓）</th>
+                <td class="cmp-yes">✓ 三大滿貫賽事直播</td>
+                <td class="cmp-no">✕ 不包含</td>
+              </tr>
+              <tr>
+                <th scope="row">桌球、高爾夫、羽毛球、乒乓球及 NFL</th>
+                <td class="cmp-yes">✓ WST 桌球、PGA、BWF、WTT 及 NFL</td>
+                <td class="cmp-no">✕ 不包含</td>
+              </tr>
+              <tr>
+                <th scope="row">歐美娛樂頻道 / HBO Max</th>
+                <td class="cmp-yes">✓ 包含歐美星級娛樂內容</td>
+                <td class="cmp-no">✕ 純足球及賽馬組合</td>
+              </tr>
+              <tr>
+                <th scope="row">適合觀眾類型</th>
+                <td><strong>資深體育迷及家庭：</strong>每個月只需多 $80，睇齊五大聯賽、歐聯、F1、網球及歐美劇集電影</td>
+                <td><strong>專注英超西甲及賽馬球迷：</strong>集中追捧英超、西甲、曼聯頻道及賽馬資訊</td>
+              </tr>
+              <tr>
+                <th scope="row">立即查詢</th>
+                <td>
+                  <a href="https://wa.me/85259247345?text=你好 Benny！我想查詢【六星體育及歐美星級娛樂組合 ($328)】優惠。" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                    查詢六星體育組合
+                  </a>
+                </td>
+                <td>
+                  <a href="https://wa.me/85259247345?text=你好 Benny！我想查詢【三重足球組合 ($248起)】優惠。" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    查詢三重足球組合
+                  </a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 申請流程 -->
+    <section id="steps">
+      <div class="container">
+        <div class="section-header">
+          <h2>簡單 3 步・輕鬆開通 Now TV</h2>
+          <p>免門市排隊，無論你想用機頂盒定 Smart TV / 手機 App 睇都一樣方便。</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <h3>WhatsApp 查詢</h3>
+            <p>話我知你想睇嘅<strong>聯賽／節目</strong>（例如英超、歐聯、F1 或劇集），以及有冇用緊網上行寬頻，即時為你核對最新組合優惠。</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <h3>揀計劃及登記</h3>
+            <p>比較不同組合月費及合約期（24 或 36 個月），揀啱最抵方案後全程網上遙距辦妥登記手續。</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <h3>專人跟進至順利開通</h3>
+            <p>專人跟進機頂盒預約安裝或 Now TV App 賬戶啟用進度，確保開賽前順利開通，安坐家中享受直播。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 常見問題 -->
+    <section id="faq" class="section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Now TV 常見問題 (FAQ)</h2>
+          <p>解答申請 Now TV 體育及娛樂組合時最常遇到嘅疑問。</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>1. 屋企無裝網上行寬頻，都可以獨立申請 Now TV 嗎？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>可以！即使你屋企現時使用其他電訊商嘅家居寬頻，依然可以獨立申請 Now TV 服務。只要連接屋企現有 Wi-Fi 或寬頻網絡，透過 Now TV 機頂盒或指定智能電視／手機 App 即可收看。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>2. 申請 Now TV 一定要拉線裝機頂盒，定係可以直接用 App 睇？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>視乎你揀選嘅服務模式而定：傳統機頂盒方案支援大電視穩定 4K 直播；而部分指定組合亦支援 <strong>Now TV App</strong> 直接登入 Samsung / LG 等指定智能電視、手機或平板電腦收看，免拉線亦可以喺出街時用手機追直播。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>3. 「Now 星級娛樂精選」附送嘅 HBO Max 點樣使用？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>成功開通「Now 星級娛樂精選」後，你會收到專屬啟用連結／賬戶指示，只要下載 <strong>HBO Max</strong> 應用程式並綁定你嘅 Now ID，就可以隨時點播 HBO 原創劇集、華納兄弟大片及精選家庭娛樂節目。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>4. 如果我現時已經係 Now TV 舊客，續約或升級組合有冇優惠？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>現有客戶如果合約即將到期，或者想由單一組合升級至「六星體育及歐美星級娛樂組合」，歡迎直接透過 WhatsApp 提供資料，我哋可以幫你查閱現有賬戶專屬續約或升級禮遇。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>5. 同時申請「網上行寬頻 + Now TV」會唔會更平？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>會！同時新登記或續約網上行 1000M / 2500M 光纖寬頻並加配 Now TV 體育或娛樂組合，通常可享<strong>組合捆綁月費折扣</strong>及額外禮遇，歡迎一併查詢打包價。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 聯絡方法 -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2>立即聯絡專員查詢 Now TV 優惠</h2>
+          <p>話我知你想追邊隊波、邊項賽事定劇集，Benny 即刻幫你計最抵組合！</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="info-row">
+              <div class="info-badge" aria-hidden="true">💬</div>
+              <div>
+                <strong>WhatsApp 即時查詢專線（最快回覆）</strong>
+                <p style="margin: 4px 0 10px; color: var(--text-muted);">+852 5924 7345（服務時間：10:00 – 22:00）</p>
+                <a href="https://wa.me/85259247345?text=你好 Benny！我想查詢 Now TV 體育及娛樂組合最新優惠。" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" style="color: #ffffff;">
+                  開啟 WhatsApp 對話
+                </a>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-badge" aria-hidden="true">📞</div>
+              <div>
+                <strong>專員熱線</strong>
+                <p><a href="tel:+85259247345">+852 5924 7345</a>（Benny｜HKT 官方銷售團隊）</p>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-badge" aria-hidden="true">✉️</div>
+              <div>
+                <strong>電郵查詢</strong>
+                <p><a href="mailto:sales@telecomtribe.hk">sales@telecomtribe.hk</a></p>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="info-badge" aria-hidden="true">📺</div>
+              <div>
+                <strong>辦理方式</strong>
+                <p style="color: var(--text-muted);">全港 18 區支援網上遙距登記、機頂盒預約安裝及 Now TV App 開通跟進</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="quick-form" id="nowtvWaForm" aria-label="快速 WhatsApp 查詢 Now TV 組合">
+            <h3 style="font-size: 1.35rem; margin-bottom: 8px;">一鍵發送查詢到 WhatsApp</h3>
+            <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 18px;">揀好想睇嘅組合，按掣即自動帶入資料開啟 WhatsApp：</p>
+
+            <div class="form-group">
+              <label for="nName">稱呼</label>
+              <input type="text" id="nName" placeholder="例如：陳先生 / 李小姐" required>
+            </div>
+
+            <div class="form-group">
+              <label for="nPlan">感興趣嘅 Now TV 組合</label>
+              <select id="nPlan">
+                <option value="六星體育及歐美星級娛樂組合 ($328)">六星體育及歐美星級娛樂組合（$328 / 月）</option>
+                <option value="三重足球組合 ($248起)">三重足球組合（$248 / 月起）</option>
+                <option value="Now 星級娛樂精選 ($148)">Now 星級娛樂精選（$148 / 月）</option>
+                <option value="NBA 組合 ($68)">NBA 組合（$68 / 月）</option>
+                <option value="beIN SPORTS Super 組合 ($148)">beIN SPORTS Super 組合（$148 / 月）</option>
+                <option value="網球組合 ($98)">網球組合（$98 / 月）</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="nUserType">現時客戶類別（方便配對折扣）</label>
+              <select id="nUserType">
+                <option value="新登記 Now TV（未有用網上行寬頻）">新登記 Now TV（未有用網上行寬頻）</option>
+                <option value="現有網上行寬頻客戶加配 Now TV">現有網上行寬頻客戶加配 Now TV</option>
+                <option value="想連同網上行寬頻一齊新申請">想連同網上行寬頻一齊新申請</option>
+                <option value="現有 Now TV 客戶查詢續約／升級">現有 Now TV 客戶查詢續約／升級</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-whatsapp" style="width: 100%; font-size: 1.05rem;">
+              💬 傳送至 WhatsApp 查詢優惠
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 頁尾 -->
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="currentYear"></span> 電訊部落 TELECOM TRIBE. 版權所有。</p>
+      <p style="margin-top: 6px; font-size: 0.85rem;">HKT 官方銷售團隊 • 本網頁提供之計劃詳情及價格僅供參考，所有服務受相關電訊服務供應商之條款及細則約束。</p>
+    </div>
+  </footer>
+
+  <!-- 右下角懸浮 WhatsApp 按鈕 -->
+  <a href="https://wa.me/85259247345?text=你好 Benny！我想查詢 Now TV 體育及娛樂組合最新優惠。" target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="透過 WhatsApp 聯絡專員">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+    <span>WhatsApp 查詢</span>
+  </a>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // 1. 自動更新頁尾年份
+      document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+      // 2. 手機版選單切換
+      const menuToggle = document.getElementById('menuToggle');
+      const navMenu = document.getElementById('navMenu');
+
+      menuToggle.addEventListener('click', function () {
+        const isOpen = navMenu.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      navMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navMenu.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // 3. FAQ 手風琴
+      document.querySelectorAll('.faq-question').forEach(button => {
+        button.addEventListener('click', function () {
+          const item = this.closest('.faq-item');
+          const isActive = item.classList.toggle('active');
+          this.setAttribute('aria-expanded', String(isActive));
+        });
+      });
+
+      // 4. 一鍵帶資料開啟 WhatsApp
+      const nowtvWaForm = document.getElementById('nowtvWaForm');
+      nowtvWaForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('nName').value.trim();
+        const plan = document.getElementById('nPlan').value;
+        const userType = document.getElementById('nUserType').value;
+
+        const msg = `你好 Benny！我係 ${name}，想查詢 Now TV【${plan}】最新優惠。\n客戶類別：${userType}`;
+        const waUrl = `https://wa.me/85259247345?text=${encodeURIComponent(msg)}`;
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      });
+    });
+  </script>
+</body>
+</html>
